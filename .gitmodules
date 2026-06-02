@@ -1,0 +1,12 @@
+[submodule "Coffe_Beans"]
+	path = Coffe_Beans
+	url = https://github.com/phigeorgiopoulos-rgb/Coffe_Beans.git
+[submodule "Istanbul-Malls"]
+	path = Istanbul-Malls
+	url = https://github.com/phigeorgiopoulos-rgb/Istanbul-Malls.git
+[submodule "Hotel_Reservation_Cancellation"]
+	path = Hotel_Reservation_Cancellation
+	url = https://github.com/phigeorgiopoulos-rgb/Hotel_Reservation_Cancellation.git
+[submodule "Segmented_Customer_Buying_Habits_Analysis"]
+	path = Segmented_Customer_Buying_Habits_Analysis
+	url = https://github.com/phigeorgiopoulos-rgb/Segmented_Customer_Buying_Habits_Analysis.git
